@@ -5,7 +5,6 @@ services:
     ports:
       - "${FABRO_PORT:-32276}:32276"
     volumes:
-      - fabro-storage:/storage
       - /var/run/docker.sock:/var/run/docker.sock
     env_file:
       - path: .env
